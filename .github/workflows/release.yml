@@ -47,7 +47,6 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: precisionscale-release
-          path: dist
       - name: Publish through PyPI Trusted Publishing
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
