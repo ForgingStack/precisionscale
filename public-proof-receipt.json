@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "package": "precisionscale",
+  "package_version": "1.0.0",
+  "version_source": "installed_package_metadata",
+  "timestamp_utc": "2026-12-28T18:24:18.843962+00:00",
+  "environment": {
+    "python": "3.12.12",
+    "platform": "Linux-6.18.68-x86_64-with-glibc2.36"
+  },
+  "regression": {
+    "formula": "3*x0 - 2*x1 + 0.5*x2 + 10",
+    "constant_feature_used": false,
+    "training_samples": 2000,
+    "held_out_samples": 500,
+    "epochs": 20,
+    "batch_size": 100,
+    "learning_rate": "1.0",
+    "precision_digits": 50,
+    "test_mse": "3.4053545862754369545952423417739143050631591163882E-10",
+    "prediction_at_x0_1_x1_0_x2_0": "12.999982127328420822727945671182176579243792335108",
+    "true_answer": "13",
+    "learned_bias": "9.9999816019973384557985656870244033818480865955119"
+  },
+  "parallel": {
+    "workers": [
+      1,
+      2
+    ],
+    "serial_state_sha256": "7271447500cb8273e1e21bb19210d9772ac5e64cb859fa69369f09392fbab486",
+    "parallel_state_sha256": "7271447500cb8273e1e21bb19210d9772ac5e64cb859fa69369f09392fbab486"
+  },
+  "logistic": {
+    "examples_per_epoch": 400,
+    "epochs": 5,
+    "positive_probability": "0.97641685362327696142451112311096276427693203494598",
+    "negative_probability": "0.038748170516330207563459167941884346347375235503356"
+  },
+  "precision_demonstration": {
+    "decimal_digits": 80,
+    "exact_aggregation_result": "1E-60",
+    "naive_float64_result": 0.0
+  },
+  "checks": {
+    "held_out_regression": true,
+    "known_answer_prediction": true,
+    "serial_parallel_identical": true,
+    "logistic_positive": true,
+    "logistic_negative": true,
+    "precision_retention": true
+  },
+  "all_passed": true,
+  "scope": "This receipt verifies one reproducible synthetic workload and specific numerical properties. It does not prove universal accuracy, safety, or superiority."
+}

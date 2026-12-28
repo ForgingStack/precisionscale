@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-28T15:57:35.514869+00:00",
+  "environment": {
+    "python": "3.12.12",
+    "platform": "Linux-6.18.68-x86_64-with-glibc2.36",
+    "processor": "",
+    "cpu_count": 2
+  },
+  "workload": {
+    "samples": 1200,
+    "features": 24,
+    "nonzero_features_per_sample": 6,
+    "epochs": 3,
+    "batch_size": 64,
+    "precision_digits": 50,
+    "repeats_per_worker_count": 5,
+    "seed": 20261228
+  },
+  "runs": [
+    {
+      "workers": 1,
+      "repeats": 5,
+      "median_elapsed_seconds": 0.23165272400001413,
+      "median_examples_per_second": 15540.503637676975,
+      "min_examples_per_second": 15499.985285781628,
+      "max_examples_per_second": 15623.255064134037,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "matches_reference_state": true
+    },
+    {
+      "workers": 2,
+      "repeats": 5,
+      "median_elapsed_seconds": 0.21015667500000745,
+      "median_examples_per_second": 17130.0768819257,
+      "min_examples_per_second": 17071.223444085408,
+      "max_examples_per_second": 18447.57204124922,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "matches_reference_state": true
+    }
+  ],
+  "trials": [
+    {
+      "workers": 1,
+      "elapsed_seconds": 0.23098097300010068,
+      "examples_per_second": 15585.699346752821,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 0,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 1,
+      "elapsed_seconds": 0.23042573300006097,
+      "examples_per_second": 15623.255064134037,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 1,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 1,
+      "elapsed_seconds": 0.23165272400001413,
+      "examples_per_second": 15540.503637676975,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 2,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 1,
+      "elapsed_seconds": 0.23204067400001804,
+      "examples_per_second": 15514.521389468642,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 3,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 1,
+      "elapsed_seconds": 0.2322582849999435,
+      "examples_per_second": 15499.985285781628,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 4,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 2,
+      "elapsed_seconds": 0.21088119499995628,
+      "examples_per_second": 17071.223444085408,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 0,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 2,
+      "elapsed_seconds": 0.21045608499991886,
+      "examples_per_second": 17105.70639951507,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 1,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 2,
+      "elapsed_seconds": 0.21015667500000745,
+      "examples_per_second": 17130.0768819257,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 2,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 2,
+      "elapsed_seconds": 0.1951476320000438,
+      "examples_per_second": 18447.57204124922,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 3,
+      "matches_reference_state": true
+    },
+    {
+      "workers": 2,
+      "elapsed_seconds": 0.1994518459999881,
+      "examples_per_second": 18049.46944437012,
+      "evaluation_loss": "0.00016834737112770039405839469066340366493783941296459",
+      "evaluation_mse": "0.00033669474225540078811678938132680732987567882592919",
+      "final_precision_digits": 50,
+      "state_sha256": "f62e2c8a21a28f2c7ce75e29e09efe9fb495308b10d71f27e09822e99e257dcb",
+      "repeat": 4,
+      "matches_reference_state": true
+    }
+  ],
+  "precision_demonstration": {
+    "decimal_digits": 80,
+    "exact_aggregation_result": "1E-60",
+    "naive_float64_result": 0.0,
+    "passed": true
+  },
+  "interpretation": "Measurements apply only to this synthetic sparse-regression workload and host. Process startup can outweigh parallel gains. Matching hashes establish numerical equivalence, not predictive superiority over other algorithms."
+}

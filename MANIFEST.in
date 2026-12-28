@@ -1,0 +1,4 @@
+include LICENSE README.md RELEASE.md ENGINEERING.md
+include verify_release.py benchmark.py benchmark-results.json public-proof-receipt.json
+recursive-include tests *.py
+recursive-include .github *.yml
